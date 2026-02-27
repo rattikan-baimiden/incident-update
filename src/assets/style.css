@@ -1,0 +1,138 @@
+.icon:hover {
+  filter: brightness(0.7);
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+  margin-top: -5px;
+}
+
+.navbar.fixed-bottom {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  box-shadow: 0 -4px 8px rgba(0, 0, 0, 0.2);
+  z-index: 1500;
+}
+
+.navbar {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.container {
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+.background {
+  background-color: #222222;
+}
+
+/* .main-container {
+  display: flex;
+  margin-top: 52px;
+  margin-left: -12px;
+  height: calc(100vh - 105px);
+} */
+
+/* .left-panel {
+  width: 430px;
+  display: flex;
+  flex-direction: column;
+  background-color: #222222;
+  color: white;
+  padding: 10px;
+  box-sizing: border-box;
+  z-index: 1000;
+} */
+
+/* .right-panel {
+  flex-grow: 1;
+  overflow: hidden;
+  padding: 20px;
+  background-color: #222222;
+  margin-right: -12px;
+} */
+
+.search-box {
+  margin-bottom: -23px;
+}
+
+.left-box {
+  margin-top: 3px;
+  flex-grow: 1;
+  background-color: #484848;
+  padding: 20px;
+  color: white;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #222222 #434343;
+}
+
+.btn-save {
+  border-radius: 15px;
+  width: 25%;
+  margin-right: 10px;
+  padding: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  background-color: #bfc7a7; /* สีฟ้า */
+  color: white;
+  border: none;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-save:hover {
+  background-color: #7d98; /* สีเข้มขึ้น */
+}
+
+.btn-save:active {
+  background-color: #004494; /* กดแล้วเข้มขึ้น */
+  transform: scale(1);
+}
+
+.btn-save:focus {
+  outline: none;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+.btn-delete {
+  background-color: #dc3545; /* สีแดง */
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 5px; /* ระยะห่างระหว่างไอคอนกับข้อความ */
+}
+
+.btn-delete-transparent {
+  background: #484848;
+  color: white; /* สีตัวอักษรแดง */
+  border: none; /* ไม่มีเส้นขอบ */
+  padding: 10px 15px;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.btn-delete-transparent:hover {
+  background: #484848;
+}
+
+/* trigger */
+@import "https://cdn.jsdelivr.net/npm/@vue-flow/core@1.41.7/dist/style.css";
+@import "https://cdn.jsdelivr.net/npm/@vue-flow/core@1.41.7/dist/theme-default.css";
+@import "https://cdn.jsdelivr.net/npm/@vue-flow/controls@latest/dist/style.css";
+@import "https://cdn.jsdelivr.net/npm/@vue-flow/minimap@latest/dist/style.css";
+@import "https://cdn.jsdelivr.net/npm/@vue-flow/node-resizer@latest/dist/style.css";
